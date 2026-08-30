@@ -1,0 +1,135 @@
+/* ==============================================================================
+   🌾 AnnapurnaSetu (अन्नपूर्णा सेतु) - Professional AgriTech Theme (style.css)
+   100% Responsive & Smartphone-Optimized Styles
+   ============================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --color-sage: #748369;
+    --color-sand: #ceb99a;
+    --color-sage-dark: #1b2218;
+    --color-sand-light: #faf6f0;
+}
+
+/* Prevent horizontal overflow on smartphones */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', 'Mukta', sans-serif;
+    background-color: #faf6f0;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(116, 131, 105, 0.06) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(206, 185, 154, 0.08) 0%, transparent 40%),
+        linear-gradient(rgba(250, 246, 240, 0.98), rgba(250, 246, 240, 0.98)),
+        url('farmer_hero_bg.png');
+    background-attachment: fixed;
+    background-size: cover;
+    color: #1b2218;
+}
+
+/* 2. Full-Width Sunset Farmer Hero Banner */
+.hero-farmer-banner {
+    background-color: #1b2218;
+    background-image: 
+        linear-gradient(to right, rgba(15, 20, 14, 0.88) 0%, rgba(25, 32, 22, 0.65) 45%, rgba(0, 0, 0, 0.25) 100%),
+        url('farmer_hero_bg.png');
+    background-size: cover;
+    background-position: center 38%;
+    background-repeat: no-repeat;
+}
+
+/* 3. Glassmorphism Mandi Cards with Organic Depth */
+.glass-card {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(206, 185, 154, 0.45);
+    box-shadow: 0 4px 15px -3px rgba(116, 131, 105, 0.08);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px -8px rgba(116, 131, 105, 0.22);
+    border-color: #748369;
+}
+
+/* Best Deal Card Highlights */
+.best-deal-card {
+    border: 2px solid #748369 !important;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(242, 233, 220, 0.4) 100%);
+    box-shadow: 0 8px 24px -6px rgba(116, 131, 105, 0.25);
+}
+
+/* 4. Modal Headers */
+.modal-header-farm {
+    background-color: #2b3427;
+    background-image: 
+        linear-gradient(to right, rgba(27, 34, 24, 0.94) 0%, rgba(43, 52, 39, 0.88) 60%, rgba(116, 131, 105, 0.75) 100%),
+        url('farmer_hero_bg.png');
+    background-size: cover;
+    background-position: center 40%;
+}
+
+.modal-header-buyer {
+    background-color: #36291a;
+    background-image: 
+        linear-gradient(to right, rgba(27, 34, 24, 0.94) 0%, rgba(68, 54, 37, 0.88) 60%, rgba(116, 131, 105, 0.75) 100%),
+        url('farmer_hero_bg.png');
+    background-size: cover;
+    background-position: center 40%;
+}
+
+/* 5. Modal Backdrop & Mobile Sheet Positioning */
+.modal-backdrop {
+    background-color: rgba(18, 24, 16, 0.84);
+    backdrop-filter: blur(8px);
+}
+
+/* 6. Footer Agricultural Landscape Background */
+.footer-farm-bg {
+    background-color: #1b2218;
+    background-image: 
+        linear-gradient(to top, rgba(15, 20, 14, 0.96) 0%, rgba(27, 34, 24, 0.92) 100%),
+        url('farmer_hero_bg.png');
+    background-size: cover;
+    background-position: bottom;
+}
+
+/* 7. PIN & OTP Input Styling - Zero Clipping / Zero Horizontal Sliding */
+#quickPinInput, #loginPin, #otpInput {
+    letter-spacing: 0.2em;
+    text-indent: 0.2em;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 8. Touch-friendly Interactive Elements for Phones */
+button, select, input, a {
+    touch-action: manipulation;
+}
+
+/* 9. Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f2e9dc;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ceb99a;
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #748369;
+}
